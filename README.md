@@ -1,0 +1,2 @@
+# Streaming_ingestion_pipeline_SnowFlake_AWS
+LinkedIbLearning course
